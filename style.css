@@ -1,126 +1,164 @@
-/* Jaqui Running Club — estilo deportivo (inspirado en el deporte, sin logos ni marcas) */
+/* Jaqui Running Club — estilo limpio tipo Webflow (editorial, aireado) */
 :root{
-  --black:#111111;
-  --ink:#141414;
-  --white:#ffffff;
-  --paper:#f4f4f1;
-  --grey:#6b6b6b;
-  --line:#111111;
-  --volt:#d4ff00;
-  --volt-dark:#a8cc00;
-  --red:#e10600;
-  --text:#141414;
-  --muted:#555555;
+  --black:#111111; --ink:#1a1a1a; --white:#ffffff; --paper:#fbfbf8;
+  --soft:#f2f2ee; --grey:#6b6b6b; --muted:#5a5a5a; --line:#e5e5e0;
+  --volt:#d4ff00; --red:#e10600; --text:#1a1a1a;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--text);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
-h1,h2,h3,.logo,.fivek-num{font-family:'Anton','Archivo Black','Oswald',sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.95}
+body{background:var(--paper);color:var(--text);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+h1,h2,h3,.logo{font-family:'Anton','Archivo Black','Oswald',sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1.02}
 a{color:var(--red)}
+img{max-width:100%}
 
-/* Nav */
-.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:#fff;border-bottom:3px solid var(--black)}
-.logo{font-family:'Archivo Black','Anton',sans-serif;font-weight:900;font-size:1.05rem;color:#111;text-decoration:none;letter-spacing:.02em;text-transform:uppercase}
+/* Nav limpia */
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.logo{font-family:'Archivo Black','Anton',sans-serif;font-weight:900;font-size:1rem;color:#111;text-decoration:none;letter-spacing:.03em;text-transform:uppercase}
 .logo span{color:var(--red)}
-.menu{display:flex;gap:18px;flex-wrap:wrap}
-.menu a{color:#111;text-decoration:none;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.menu{display:flex;gap:20px;flex-wrap:wrap}
+.menu a{color:#111;text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 .menu a:hover{color:var(--red)}
+.menu a.cta{color:var(--red)}
 
-/* Hero — negro mate con franja diagonal volt */
-.hero{padding:72px 22px 56px;text-align:center;background:#111;color:#fff;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;left:-10%;right:-10%;top:0;height:14px;background:repeating-linear-gradient(-45deg,var(--volt) 0 28px,#111 28px 56px)}
-.hero::after{content:"5K";position:absolute;right:-10px;bottom:-42px;font-family:'Anton',sans-serif;font-size:11rem;line-height:1;color:rgba(255,255,255,.06);pointer-events:none}
-.kicker{color:var(--volt);font-size:.85rem;font-weight:800;letter-spacing:.22em;margin-bottom:14px;text-transform:uppercase}
-.hero h1{font-size:clamp(2.6rem,8vw,5rem);line-height:.92;color:#fff}
-.hero h1 .pink{color:var(--volt)}
-.hero p.lead{max-width:640px;margin:18px auto 0;color:#d8d8d8;font-size:1.08rem;font-weight:500}
-.hero-img{width:min(420px,88vw);border:3px solid #fff;box-shadow:8px 8px 0 var(--volt);margin:32px auto 0;display:block;object-fit:cover;aspect-ratio:4/5;border-radius:0}
-.avatar{width:180px;height:180px;object-fit:cover;border:3px solid #111;box-shadow:6px 6px 0 var(--red);margin:24px auto 0;display:block;border-radius:0}
+/* Hero editorial dos columnas + palabra gigante */
+.hero{position:relative;overflow:hidden;background:#fff;padding:72px 28px 64px}
+.hero-word{position:absolute;left:0;right:0;bottom:-10px;font-family:'Anton',sans-serif;font-size:clamp(4rem,14vw,11rem);line-height:.8;color:#f0f0ea;white-space:nowrap;pointer-events:none;user-select:none;text-transform:uppercase}
+.hero-inner{position:relative;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.kicker{color:var(--red);font-size:.82rem;font-weight:800;letter-spacing:.22em;margin-bottom:16px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);color:#111}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p.lead{max-width:560px;margin:18px 0 0;color:var(--muted);font-size:1.08rem}
+.hero-img{width:100%;border-radius:20px;display:block;object-fit:cover;aspect-ratio:4/5;box-shadow:0 24px 48px rgba(0,0,0,.14)}
+.hero-quote{margin-top:16px;font-family:'Oswald',sans-serif;font-weight:600;font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;color:#111;text-align:center}
+.hero-quote::before{content:"\201C";color:var(--red)}
 
-/* Franja de datos deportivos (antes: terminal) */
-.strip{max-width:680px;margin:30px auto 0;display:flex;justify-content:center;gap:0;flex-wrap:wrap;background:#fff;color:#111;border:3px solid #111;box-shadow:6px 6px 0 var(--volt)}
-.strip span{padding:14px 20px;font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
-.strip span + span{border-left:3px solid #111}
-.strip strong{font-family:'Anton',sans-serif;font-size:1.4rem;color:var(--red);margin-right:6px;letter-spacing:0}
-.terminal{display:none}
+/* Cifras honestas */
+.stats{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 28px 8px;position:relative}
+.stat{background:#111;color:#fff;border-radius:16px;padding:24px 26px}
+.stat strong{display:block;font-family:'Anton',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1;color:var(--volt)}
+.stat span{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#d8d8d8}
+.stat.light{background:var(--volt);color:#111}
+.stat.light strong{color:#111}
+.stat.light span{color:#333}
 
-/* Botones grandes, rectos, sombra dura */
-.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.btn{display:inline-block;padding:15px 26px;border-radius:0;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;border:3px solid #111;color:#111;background:var(--volt);box-shadow:5px 5px 0 #111;transition:transform .1s ease,box-shadow .1s ease}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #111}
-.btn.pink{background:var(--red);border-color:#111;color:#fff}
+/* Botones */
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;border:2px solid #111;color:#fff;background:#111;transition:transform .12s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.pink{background:var(--red);border-color:var(--red);color:#fff}
 .btn.ghost{background:#fff;color:#111}
 .btn.gold{background:var(--volt);border-color:#111;color:#111}
 
+/* Franja */
+.strip{max-width:1080px;margin:28px auto 0;display:flex;justify-content:center;gap:0;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 10px;position:relative}
+.strip span{padding:10px 18px;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.strip strong{font-family:'Anton',sans-serif;font-size:1.2rem;color:var(--red);margin-right:6px}
+
 /* Secciones */
-section{padding:56px 22px;max-width:1020px;margin:0 auto}
-section:nth-of-type(even){background:#fff}
-section h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:10px;color:#111}
-section h2::after{content:"";display:block;width:72px;height:8px;background:var(--volt);margin-top:10px;border:2px solid #111}
-section .sub{color:var(--muted);margin-bottom:26px;max-width:680px;font-size:1.02rem}
+section{padding:72px 28px;max-width:1080px;margin:0 auto}
+section.soft{background:var(--soft);max-width:none}
+section.soft .wrap{max-width:1080px;margin:0 auto}
+.eyebrow{color:var(--red);font-size:.82rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+section h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:12px;color:#111}
+section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.03rem}
+
+/* Bienvenida dos columnas */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{width:100%;border-radius:20px;display:block;object-fit:cover;aspect-ratio:4/3.4;box-shadow:0 24px 48px rgba(0,0,0,.12)}
+.split h2{margin-bottom:14px}
+.split p{color:var(--muted);margin-bottom:14px}
+.split p strong{color:#111}
+
+/* Beneficios numerados 01-04 */
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.benefit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.benefit .num{font-family:'Anton',sans-serif;font-size:2.2rem;color:var(--red);line-height:1}
+.benefit h3{font-family:'Oswald',sans-serif;font-size:1.25rem;margin:14px 0 8px}
+.benefit p{color:var(--muted);font-size:.97rem}
+
+/* Tarjetas y galería */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border:3px solid #111;padding:24px;box-shadow:6px 6px 0 #111;border-radius:0}
-.card h3{color:#111;font-size:1.25rem;margin-bottom:8px;font-family:'Oswald',sans-serif;font-weight:700}
-.card h3::before{content:"";display:inline-block;width:12px;height:12px;background:var(--volt);border:2px solid #111;margin-right:8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.card h3{font-family:'Oswald',sans-serif;font-size:1.25rem;margin-bottom:8px}
 .card p{color:var(--muted);font-size:.97rem}
-.card.pinkcard{background:#111;color:#fff}
-.card.pinkcard h3{color:var(--volt)}
-.card.pinkcard p{color:#d8d8d8}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
-.gallery figure{border:3px solid #111;overflow:hidden;background:#fff;box-shadow:6px 6px 0 #111;border-radius:0}
-.gallery img{width:100%;height:320px;object-fit:cover;display:block}
-.gallery figcaption{padding:12px 14px;font-size:.88rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#111;background:var(--volt)}
-.badge{display:inline-block;padding:5px 12px;border:3px solid #111;color:#111;background:var(--volt);font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;border-radius:0}
-.note{background:var(--volt);border:3px solid #111;padding:20px;color:#111;box-shadow:6px 6px 0 #111;border-radius:0}
-.note b{color:#111}
-footer{padding:34px 22px;text-align:center;color:#d8d8d8;background:#111;font-size:.9rem}
-footer a{color:var(--volt)}
-.age{font-size:2.2rem;border:3px solid #111;background:var(--volt);width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:#111;font-family:'Anton',sans-serif}
-@media(max-width:600px){
-  .hero{padding-top:52px}
-  .hero::after{font-size:7rem}
-  section{padding:40px 16px}
-  .strip span{padding:10px 12px}
-  .strip span + span{border-left:none}
-}
+.card.dark{background:#111;color:#fff;border-color:#111}
+.card.dark h3{color:var(--volt)}
+.card.dark p{color:#d8d8d8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+.gallery figure{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.gallery img{width:100%;height:300px;object-fit:cover;display:block}
+.gallery figcaption{padding:16px 18px;font-size:.95rem;font-weight:600;color:#111}
+.gallery figcaption::before{content:"\201C";color:var(--red);font-size:1.2rem;margin-right:2px}
 
-/* Carreras 5K mensuales */
-#cinco-k{padding:56px 22px;text-align:center}
-#cinco-k h2{margin-bottom:18px}
-.fivek{max-width:660px;margin:0 auto;text-align:left;background:#fff;border:3px solid #111;padding:26px 28px;box-shadow:8px 8px 0 var(--red)}
-.fivek-num{font-size:clamp(3.4rem,10vw,5.2rem);line-height:.9;color:#111}
-.fivek-num em{font-style:normal;color:var(--red)}
-.fivek-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase;color:#111;margin:10px 0}
-.fivek p{margin-bottom:10px;color:var(--muted)}
-.fivek p strong{color:#111}
-.hero-quote{max-width:640px;margin:20px auto 0;text-align:center;font-family:'Oswald',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--volt)}
+/* 5K mensual */
+.fivek{max-width:760px;margin:0 auto;text-align:center;background:#111;color:#fff;border-radius:24px;padding:44px 32px}
+.fivek-num{font-family:'Anton',sans-serif;font-size:clamp(3.6rem,10vw,5.6rem);line-height:.9;color:#fff}
+.fivek-num em{font-style:normal;color:var(--volt)}
+.fivek-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.08em;text-transform:uppercase;margin:12px 0}
+.fivek p{color:#d8d8d8;margin-bottom:10px}
+.fivek p strong{color:#fff}
+.fivek .btn{margin-top:10px}
 
-/* Santa 5K — navideña, manteniendo el estilo deportivo del club */
-#santa-5k{padding:56px 22px}
-.santa-badge{background:var(--red);color:#fff;border-color:#111}
-.santa-card{background:#111;color:#fff;border:3px solid #111;padding:28px;box-shadow:8px 8px 0 var(--red);border-top:14px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--red) 0 28px,#fff 28px 56px) 14}
+/* Eventos */
+.event-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.event-card .event-top{padding:26px 26px 0}
+.event-card .event-body{padding:0 26px 26px}
+.event-tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--volt);color:#111;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.event-tag.red{background:var(--red);color:#fff}
+.event-card h3{font-family:'Oswald',sans-serif;font-size:1.35rem;margin-bottom:8px}
+.event-card p{color:var(--muted);font-size:.97rem}
+.event-meta{margin:16px 0;display:grid;gap:6px;font-size:.93rem}
+.event-meta span strong{color:#111}
+.event-card .btn{margin-top:6px}
+
+/* Citas de Jaqui (en lugar de testimonios inventados) */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.quote p{font-size:1.05rem;font-weight:600;color:#111;margin-bottom:14px}
+.quote p::before{content:"\201C";color:var(--red)}
+.quote span{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+
+/* Santa 5K */
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--volt);color:#111;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.santa-badge{background:var(--red);color:#fff}
+.santa-card{background:#111;color:#fff;border-radius:24px;padding:36px;box-shadow:0 24px 48px rgba(0,0,0,.16)}
 .santa-card a{color:var(--volt)}
 .santa-big{font-family:'Anton',sans-serif;font-size:clamp(2rem,6vw,3rem);line-height:.95;text-transform:uppercase;color:#fff}
 .santa-big em{font-style:normal;color:var(--red)}
 .santa-lead{color:#d8d8d8;margin:12px 0 20px;max-width:640px}
 .santa-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
-.santa-detail{background:#fff;color:#111;border:3px solid #111;padding:14px;text-align:center}
+.santa-detail{background:#fff;color:#111;border-radius:14px;padding:14px;text-align:center}
 .santa-detail strong{display:block;font-family:'Anton',sans-serif;font-size:1.5rem;color:var(--red)}
 .santa-detail span{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.santa-pending{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#fff;color:#111;border:3px solid #111;padding:16px 18px;margin-bottom:18px}
+.santa-pending{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#fff;color:#111;border-radius:14px;padding:16px 18px;margin-bottom:18px}
 .santa-pending p{margin:0;font-size:.95rem}
 .santa-pending strong{color:var(--red)}
 .santa-confirm{color:var(--volt);font-weight:700;margin-bottom:22px}
-.santa-form{background:#fff;color:#111;border:3px solid #111;padding:24px;box-shadow:6px 6px 0 var(--volt)}
+.santa-form{background:#fff;color:#111;border-radius:20px;padding:28px}
 .santa-form h3{font-family:'Oswald',sans-serif;font-size:1.3rem;text-transform:uppercase;margin-bottom:6px}
 .santa-form-sub{color:var(--muted);margin-bottom:18px}
 .santa-form label{display:block;font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 6px}
-.santa-form input{display:block;width:100%;padding:13px 14px;border:3px solid #111;font-family:'Inter',sans-serif;font-size:1rem;color:#111;background:#fff;border-radius:0}
+.santa-form input{display:block;width:100%;padding:13px 14px;border:2px solid #111;font-family:'Inter',sans-serif;font-size:1rem;color:#111;background:#fff;border-radius:12px}
 .santa-form input:focus{outline:3px solid var(--volt);outline-offset:2px}
 .santa-submit{width:100%;margin-top:22px;cursor:pointer}
-.santa-ok{margin-top:16px;background:var(--volt);border:3px solid #111;padding:14px;font-weight:700;color:#111}
+.santa-ok{margin-top:16px;background:var(--volt);border-radius:12px;padding:14px;font-weight:700;color:#111}
 .santa-share{margin-top:20px;color:#d8d8d8;font-size:.9rem}
-@media(max-width:600px){
-  .santa-card{padding:20px}
-  .santa-form{padding:18px}
+
+/* Unirse / contacto */
+.join{background:#111;color:#fff;border-radius:24px;padding:44px 32px;text-align:center;max-width:1080px}
+.join h2{color:#fff}
+.join .sub{color:#d8d8d8;margin:0 auto 10px;max-width:640px}
+.join p{color:#d8d8d8}
+.join a{color:var(--volt)}
+.note{background:var(--volt);border-radius:16px;padding:20px;color:#111;margin:0 auto 24px;max-width:720px}
+.note b{color:#111}
+footer{padding:36px 28px;text-align:center;color:#d8d8d8;background:#111;font-size:.9rem}
+footer a{color:var(--volt)}
+@media(max-width:760px){
+  .hero-inner,.split{grid-template-columns:1fr;gap:28px}
+  .hero{padding:52px 20px 48px}
+  section{padding:52px 20px}
+  .stats{grid-template-columns:1fr}
+  .santa-card{padding:24px}
+  .santa-form{padding:20px}
 }
