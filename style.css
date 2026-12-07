@@ -94,3 +94,33 @@ footer a{color:var(--volt)}
 .fivek p{margin-bottom:10px;color:var(--muted)}
 .fivek p strong{color:#111}
 .hero-quote{max-width:640px;margin:20px auto 0;text-align:center;font-family:'Oswald',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--volt)}
+
+/* Santa 5K — navideña, manteniendo el estilo deportivo del club */
+#santa-5k{padding:56px 22px}
+.santa-badge{background:var(--red);color:#fff;border-color:#111}
+.santa-card{background:#111;color:#fff;border:3px solid #111;padding:28px;box-shadow:8px 8px 0 var(--red);border-top:14px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--red) 0 28px,#fff 28px 56px) 14}
+.santa-card a{color:var(--volt)}
+.santa-big{font-family:'Anton',sans-serif;font-size:clamp(2rem,6vw,3rem);line-height:.95;text-transform:uppercase;color:#fff}
+.santa-big em{font-style:normal;color:var(--red)}
+.santa-lead{color:#d8d8d8;margin:12px 0 20px;max-width:640px}
+.santa-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
+.santa-detail{background:#fff;color:#111;border:3px solid #111;padding:14px;text-align:center}
+.santa-detail strong{display:block;font-family:'Anton',sans-serif;font-size:1.5rem;color:var(--red)}
+.santa-detail span{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.santa-pending{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#fff;color:#111;border:3px solid #111;padding:16px 18px;margin-bottom:18px}
+.santa-pending p{margin:0;font-size:.95rem}
+.santa-pending strong{color:var(--red)}
+.santa-confirm{color:var(--volt);font-weight:700;margin-bottom:22px}
+.santa-form{background:#fff;color:#111;border:3px solid #111;padding:24px;box-shadow:6px 6px 0 var(--volt)}
+.santa-form h3{font-family:'Oswald',sans-serif;font-size:1.3rem;text-transform:uppercase;margin-bottom:6px}
+.santa-form-sub{color:var(--muted);margin-bottom:18px}
+.santa-form label{display:block;font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 6px}
+.santa-form input{display:block;width:100%;padding:13px 14px;border:3px solid #111;font-family:'Inter',sans-serif;font-size:1rem;color:#111;background:#fff;border-radius:0}
+.santa-form input:focus{outline:3px solid var(--volt);outline-offset:2px}
+.santa-submit{width:100%;margin-top:22px;cursor:pointer}
+.santa-ok{margin-top:16px;background:var(--volt);border:3px solid #111;padding:14px;font-weight:700;color:#111}
+.santa-share{margin-top:20px;color:#d8d8d8;font-size:.9rem}
+@media(max-width:600px){
+  .santa-card{padding:20px}
+  .santa-form{padding:18px}
+}
