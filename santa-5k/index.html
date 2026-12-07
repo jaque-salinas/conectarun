@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santa 5K — Jaqui Running Club</title>
+<meta name="description" content="Santa 5K de Jaqui Running Club: carrera navideña de 5K en Puebla, para todos los niveles. Regístrate con tu nombre, teléfono y correo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="../">JAQUI<span>_</span>SALINAS</a><nav class="menu"><a href="../">← Volver al Running Club</a><a href="#registro">Registro</a></nav></header>
+<main id="top">
+
+<section class="hero">
+<p class="kicker">Jaqui Running Club — Puebla · México</p>
+<h1>SANTA<br><span class="pink">5K</span></h1>
+<p class="lead">La carrera más festiva del club: 5 kilómetros vestidas de Santa, con gorro rojo, música navideña y toda la familia.</p>
+<p class="hero-quote">“Cada paso me hace más fuerte: yo no me rindo.”</p>
+<div class="strip"><span><strong>5K</strong> Distancia festiva</span><span><strong>🎅</strong> Gorro rojo</span><span>Corre · Trota · Camina</span></div>
+<div class="cta-row"><a class="btn pink" href="#registro">Registrarme en la Santa 5K</a><a class="btn ghost" href="../">← Volver al Running Club</a></div>
+</section>
+
+<section id="santa-5k">
+<span class="badge santa-badge">🎅 Diciembre · Carrera navideña</span>
+<h2>Santa 5K</h2>
+<p class="sub">Como siempre en el club: corre, trota o camina, lo importante es llegar juntas a la meta y cerrar el año en movimiento.</p>
+<div class="santa-card">
+<p class="santa-big">5<em>K</em> con gorro de Santa</p>
+<p class="santa-lead">Una 5K navideña para todas: corre, trota o camina, con tu gorro de Santa y tu mejor energía de diciembre. En familia, con amigas y con el club.</p>
+<div class="santa-details">
+<div class="santa-detail"><strong>5K</strong><span>Distancia festiva</span></div>
+<div class="santa-detail"><strong>🎅</strong><span>De Santa, con gorro rojo</span></div>
+<div class="santa-detail"><strong>✓</strong><span>Todos los niveles</span></div>
+<div class="santa-detail"><strong>♥</strong><span>En familia y con el club</span></div>
+</div>
+<div class="santa-pending">
+<p><strong>Fecha:</strong> por confirmar</p>
+<p><strong>Hora:</strong> por confirmar</p>
+<p><strong>Punto de encuentro:</strong> por confirmar</p>
+<p><strong>Costo y kit:</strong> por confirmar</p>
+</div>
+<p class="santa-confirm"><strong>Al registrarte, Jaqui te confirma por WhatsApp el día, la hora y el punto de encuentro.</strong></p>
+<form id="santa-form" class="santa-form">
+<h3 id="registro">Registro — Santa 5K</h3>
+<p class="santa-form-sub">Llena tus datos y tu registro llega directo al WhatsApp de Jaqui.</p>
+<label for="santa-nombre">Nombre completo</label>
+<input id="santa-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre completo" required>
+<label for="santa-telefono">Teléfono</label>
+<input id="santa-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Tu teléfono / WhatsApp" required>
+<label for="santa-correo">Correo electrónico</label>
+<input id="santa-correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+<button class="btn pink santa-submit" type="submit">Registrarme en la Santa 5K</button>
+<p id="santa-ok" class="santa-ok" hidden>¡Listo! Se abrió WhatsApp con tu registro para la Santa 5K. Envía el mensaje y Jaqui te confirma los detalles.</p>
+</form>
+<p class="santa-share">Comparte la Santa 5K: <a href="https://jaque-salinas.github.io/jaquirunningclub.github.io/santa-5k">jaque-salinas.github.io/jaquirunningclub.github.io/santa-5k</a></p>
+<p class="santa-share"><a href="../">← Volver al Running Club</a></p>
+</div>
+</section>
+
+</main>
+<footer>
+<p>Jaqueline Salinas Zarate — Jaqui Salinas · Puebla, México</p>
+<p>WhatsApp <a href="https://wa.me/522221169215?text=Hola%20Jaqui%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n">+52 222 116 9215</a> · <a href="mailto:jaqueline.salinas.seguros@gmail.com">jaqueline.salinas.seguros@gmail.com</a> · TikTok <a href="https://www.tiktok.com/@jaquesalinaszarat" target="_blank" rel="noopener">@jaquesalinaszarat</a></p>
+<p><a href="../">Jaqui Running Club</a> · <a href="https://github.com/jaque-salinas" target="_blank" rel="noopener">GitHub — jaque-salinas</a></p>
+</footer>
+
+<script>
+document.getElementById('santa-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var nombre = document.getElementById('santa-nombre').value.trim();
+  var telefono = document.getElementById('santa-telefono').value.trim();
+  var correo = document.getElementById('santa-correo').value.trim();
+  var mensaje = 'Hola Jaqui, quiero registrarme en la Santa 5K\n\nNombre completo: ' + nombre + '\nTeléfono: ' + telefono + '\nCorreo electrónico: ' + correo;
+  window.open('https://wa.me/522221169215?text=' + encodeURIComponent(mensaje), '_blank');
+  document.getElementById('santa-ok').hidden = false;
+});
+</script>
+</body>
+</html>
