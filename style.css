@@ -1,0 +1,55 @@
+
+:root{--bg:#0a0a14;--bg2:#0d0d1a;--card:#12122a;--teal:#00f0ff;--pink:#ff2d95;--purple:#a855f7;--lime:#b6ff00;--gold:#e8b64c;--text:#e8e8f0;--muted:#9a9ab0;--line:rgba(0,240,255,.25)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Share Tech Mono',ui-monospace,monospace;line-height:1.6}
+h1,h2,h3,.logo{font-family:'Orbitron',sans-serif;letter-spacing:.04em}
+a{color:var(--teal)}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:rgba(10,10,20,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.logo{font-weight:900;font-size:1.05rem;color:#fff;text-decoration:none}
+.logo span{color:var(--pink)}
+.menu{display:flex;gap:16px;flex-wrap:wrap}
+.menu a{color:var(--text);text-decoration:none;font-size:.9rem}
+.menu a:hover{color:var(--teal)}
+.hero{padding:64px 22px 48px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(168,85,247,.28),transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(0,240,255,.18),transparent 55%),var(--bg2)}
+.kicker{color:var(--teal);font-size:.85rem;letter-spacing:.15em;margin-bottom:12px}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;text-shadow:0 0 24px rgba(0,240,255,.45)}
+.hero h1 .pink{color:var(--pink);text-shadow:0 0 24px rgba(255,45,149,.55)}
+.hero p.lead{max-width:640px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
+.hero-img{width:min(420px,88vw);border-radius:18px;border:2px solid var(--teal);box-shadow:0 0 32px rgba(0,240,255,.35);margin:28px auto 0;display:block;object-fit:cover;aspect-ratio:4/5}
+.avatar{width:180px;height:180px;object-fit:cover;border-radius:50%;border:3px solid var(--pink);box-shadow:0 0 32px rgba(255,45,149,.5);margin:24px auto 0;display:block}
+.terminal{max-width:640px;margin:28px auto 0;text-align:left;background:#05050c;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:.92rem}
+.terminal .prompt{color:var(--teal)}
+.terminal .out{color:#c9f7ff}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-family:'Orbitron',sans-serif;font-weight:700;font-size:.92rem;border:2px solid var(--teal);color:#04121a;background:var(--teal)}
+.btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.ghost{background:transparent;color:var(--teal)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1200}
+section{padding:52px 22px;max-width:1020px;margin:0 auto}
+section h2{font-size:1.6rem;margin-bottom:8px}
+section h2::before{content:"// ";color:var(--pink)}
+section .sub{color:var(--muted);margin-bottom:24px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{color:var(--teal);font-size:1.05rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.card.pinkcard h3{color:var(--pink)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.gallery figure{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.gallery img{width:100%;height:320px;object-fit:cover;display:block}
+.gallery figcaption{padding:10px 12px;font-size:.85rem;color:var(--muted)}
+.badge{display:inline-block;padding:4px 10px;border:1px solid var(--pink);color:var(--pink);border-radius:999px;font-size:.78rem;margin-bottom:10px}
+.note{background:#1a0a14;border:1px solid rgba(255,45,149,.4);border-radius:12px;padding:18px;color:#ffd7ea}
+.note b{color:#fff}
+footer{padding:32px 22px;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.88rem}
+footer a{color:var(--teal)}
+.age{font-size:2.2rem;border:3px solid var(--pink);border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--pink);font-family:'Orbitron',sans-serif;font-weight:900}
+@media(max-width:600px){.hero{padding-top:44px}section{padding:38px 16px}}
+
+/* Carreras 5K mensuales */
+#cinco-k{padding:48px 22px;text-align:center}
+#cinco-k h2{margin-bottom:18px}
+.fivek{max-width:640px;margin:0 auto;text-align:left;background:#12122a;border:1px solid rgba(255,45,149,.45);border-radius:14px;padding:22px 24px;box-shadow:0 0 28px rgba(255,45,149,.25)}
+.fivek-title{font-family:'Orbitron',sans-serif;font-weight:700;color:#ff2d95;margin-bottom:10px}
+.fivek p{margin-bottom:10px}
