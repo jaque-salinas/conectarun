@@ -93,3 +93,4 @@ footer a{color:var(--volt)}
 .fivek-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase;color:#111;margin:10px 0}
 .fivek p{margin-bottom:10px;color:var(--muted)}
 .fivek p strong{color:#111}
+.hero-quote{max-width:640px;margin:20px auto 0;text-align:center;font-family:'Oswald',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--volt)}
