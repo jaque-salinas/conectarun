@@ -2,7 +2,7 @@
 :root{
   --black:#111111; --ink:#1a1a1a; --white:#ffffff; --paper:#fbfbf8;
   --soft:#f2f2ee; --grey:#6b6b6b; --muted:#5a5a5a; --line:#e5e5e0;
-  --volt:#d4ff00; --red:#e10600; --text:#1a1a1a;
+  --pink:#E4007C; --pink-light:#FF4DA6; --red:#e10600; --text:#1a1a1a;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -35,9 +35,9 @@ img{max-width:100%}
 /* Cifras honestas */
 .stats{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 28px 8px;position:relative}
 .stat{background:#111;color:#fff;border-radius:16px;padding:24px 26px}
-.stat strong{display:block;font-family:'Anton',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1;color:var(--volt)}
+.stat strong{display:block;font-family:'Anton',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1;color:var(--pink)}
 .stat span{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#d8d8d8}
-.stat.light{background:var(--volt);color:#111}
+.stat.light{background:var(--pink);color:#111}
 .stat.light strong{color:#111}
 .stat.light span{color:#333}
 
@@ -47,7 +47,7 @@ img{max-width:100%}
 .btn:hover{transform:translateY(-2px)}
 .btn.pink{background:var(--red);border-color:var(--red);color:#fff}
 .btn.ghost{background:#fff;color:#111}
-.btn.gold{background:var(--volt);border-color:#111;color:#111}
+.btn.rosa{background:var(--pink);border-color:#111;color:#111}
 
 /* Franja */
 .strip{max-width:1080px;margin:28px auto 0;display:flex;justify-content:center;gap:0;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 10px;position:relative}
@@ -82,7 +82,7 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 .card h3{font-family:'Oswald',sans-serif;font-size:1.25rem;margin-bottom:8px}
 .card p{color:var(--muted);font-size:.97rem}
 .card.dark{background:#111;color:#fff;border-color:#111}
-.card.dark h3{color:var(--volt)}
+.card.dark h3{color:var(--pink)}
 .card.dark p{color:#d8d8d8}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
 .gallery figure{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.05)}
@@ -93,7 +93,7 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 /* 5K mensual */
 .fivek{max-width:760px;margin:0 auto;text-align:center;background:#111;color:#fff;border-radius:24px;padding:44px 32px}
 .fivek-num{font-family:'Anton',sans-serif;font-size:clamp(3.6rem,10vw,5.6rem);line-height:.9;color:#fff}
-.fivek-num em{font-style:normal;color:var(--volt)}
+.fivek-num em{font-style:normal;color:var(--pink)}
 .fivek-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.08em;text-transform:uppercase;margin:12px 0}
 .fivek p{color:#d8d8d8;margin-bottom:10px}
 .fivek p strong{color:#fff}
@@ -103,7 +103,7 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 .event-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.05)}
 .event-card .event-top{padding:26px 26px 0}
 .event-card .event-body{padding:0 26px 26px}
-.event-tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--volt);color:#111;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.event-tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--pink);color:#111;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 .event-tag.red{background:var(--red);color:#fff}
 .event-card h3{font-family:'Oswald',sans-serif;font-size:1.35rem;margin-bottom:8px}
 .event-card p{color:var(--muted);font-size:.97rem}
@@ -119,10 +119,10 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 .quote span{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
 
 /* Santa 5K */
-.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--volt);color:#111;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--pink);color:#111;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 .santa-badge{background:var(--red);color:#fff}
 .santa-card{background:#111;color:#fff;border-radius:24px;padding:36px;box-shadow:0 24px 48px rgba(0,0,0,.16)}
-.santa-card a{color:var(--volt)}
+.santa-card a{color:var(--pink-light)}
 .santa-big{font-family:'Anton',sans-serif;font-size:clamp(2rem,6vw,3rem);line-height:.95;text-transform:uppercase;color:#fff}
 .santa-big em{font-style:normal;color:var(--red)}
 .santa-lead{color:#d8d8d8;margin:12px 0 20px;max-width:640px}
@@ -133,15 +133,15 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 .santa-pending{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:#fff;color:#111;border-radius:14px;padding:16px 18px;margin-bottom:18px}
 .santa-pending p{margin:0;font-size:.95rem}
 .santa-pending strong{color:var(--red)}
-.santa-confirm{color:var(--volt);font-weight:700;margin-bottom:22px}
+.santa-confirm{color:var(--pink-light);font-weight:700;margin-bottom:22px}
 .santa-form{background:#fff;color:#111;border-radius:20px;padding:28px}
 .santa-form h3{font-family:'Oswald',sans-serif;font-size:1.3rem;text-transform:uppercase;margin-bottom:6px}
 .santa-form-sub{color:var(--muted);margin-bottom:18px}
 .santa-form label{display:block;font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 6px}
 .santa-form input{display:block;width:100%;padding:13px 14px;border:2px solid #111;font-family:'Inter',sans-serif;font-size:1rem;color:#111;background:#fff;border-radius:12px}
-.santa-form input:focus{outline:3px solid var(--volt);outline-offset:2px}
+.santa-form input:focus{outline:3px solid var(--pink);outline-offset:2px}
 .santa-submit{width:100%;margin-top:22px;cursor:pointer}
-.santa-ok{margin-top:16px;background:var(--volt);border-radius:12px;padding:14px;font-weight:700;color:#111}
+.santa-ok{margin-top:16px;background:var(--pink);border-radius:12px;padding:14px;font-weight:700;color:#111}
 .santa-share{margin-top:20px;color:#d8d8d8;font-size:.9rem}
 
 /* Unirse / contacto */
@@ -149,11 +149,11 @@ section .sub{color:var(--muted);margin-bottom:32px;max-width:680px;font-size:1.0
 .join h2{color:#fff}
 .join .sub{color:#d8d8d8;margin:0 auto 10px;max-width:640px}
 .join p{color:#d8d8d8}
-.join a{color:var(--volt)}
-.note{background:var(--volt);border-radius:16px;padding:20px;color:#111;margin:0 auto 24px;max-width:720px}
+.join a{color:var(--pink-light)}
+.note{background:var(--pink);border-radius:16px;padding:20px;color:#111;margin:0 auto 24px;max-width:720px}
 .note b{color:#111}
 footer{padding:36px 28px;text-align:center;color:#d8d8d8;background:#111;font-size:.9rem}
-footer a{color:var(--volt)}
+footer a{color:var(--pink-light)}
 @media(max-width:760px){
   .hero-inner,.split{grid-template-columns:1fr;gap:28px}
   .hero{padding:52px 20px 48px}
