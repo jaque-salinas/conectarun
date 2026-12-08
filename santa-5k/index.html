@@ -101,19 +101,12 @@ footer a{color:#ff9ecf}
 </div>
 <p class="santa-confirm">📸 Habrá stand para fotos.</p>
 <p class="santa-confirm"><strong>Al registrarte, Jaqui te confirma por WhatsApp el punto de encuentro.</strong></p>
-<!-- PENDIENTE: aquí irá el embed de Tally cuando Jaqui cree el formulario (eligió Tally, gratis). El formulario actual de WhatsApp sigue funcionando y NO se quita hasta pegar el código de Tally aquí. -->
-<form id="santa-form" class="santa-form">
-<h3 id="registro">Registro — Santa 5K</h3>
-<p class="santa-form-sub">Llena tus datos y tu registro llega directo al WhatsApp de Jaqui.</p>
-<label for="santa-nombre">Nombre completo</label>
-<input id="santa-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre completo" required>
-<label for="santa-telefono">Teléfono</label>
-<input id="santa-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Tu teléfono / WhatsApp" required>
-<label for="santa-correo">Correo electrónico</label>
-<input id="santa-correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required>
-<button class="btn pink santa-submit" type="submit">Registrarme en la Santa 5K</button>
-<p id="santa-ok" class="santa-ok" hidden>¡Listo! Se abrió WhatsApp con tu registro para la Santa 5K. Envía el mensaje y Jaqui te confirma los detalles.</p>
-</form>
+<div id="registro" class="santa-form">
+<h3>Registro — Santa 5K</h3>
+<p class="santa-form-sub">Llena tus datos y tu registro queda guardado en el formulario de la Santa 5K.</p>
+<iframe data-tally-src="https://tally.so/embed/EqXbG4?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="387" frameborder="0" marginheight="0" marginwidth="0" title="Registro — Santa 5K | Jaqui Running Club"></iframe><script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){try{/^https?:$/.test(new URL(e.dataset.tallySrc,d.baseURI).protocol)&&(e.src=e.dataset.tallySrc)}catch(r){}}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+<p class="santa-form-sub">¿Dudas o quieres contactar a Jaqui? Escríbele por <a href="https://wa.me/522221169215?text=Hola%20Jaqui%2C%20tengo%20una%20duda%20sobre%20la%20Santa%205K" target="_blank" rel="noopener">WhatsApp +52 222 116 9215</a>.</p>
+</div>
 <p class="santa-share">Comparte la Santa 5K: <a href="https://jaque-salinas.github.io/jaquirunningclub/santa5k">jaque-salinas.github.io/jaquirunningclub/santa5k</a></p>
 <p class="santa-share"><a href="../">← Volver al Running Club</a></p>
 </div>
@@ -139,17 +132,6 @@ footer a{color:#ff9ecf}
 <p><a href="../">Jaqui Running Club</a> · <a href="https://github.com/jaque-salinas" target="_blank" rel="noopener">GitHub — jaque-salinas</a></p>
 </footer>
 
-<script>
-document.getElementById('santa-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var nombre = document.getElementById('santa-nombre').value.trim();
-  var telefono = document.getElementById('santa-telefono').value.trim();
-  var correo = document.getElementById('santa-correo').value.trim();
-  var mensaje = 'Hola Jaqui, quiero registrarme en la Santa 5K\n\nNombre completo: ' + nombre + '\nTeléfono: ' + telefono + '\nCorreo electrónico: ' + correo;
-  window.open('https://wa.me/522221169215?text=' + encodeURIComponent(mensaje), '_blank');
-  document.getElementById('santa-ok').hidden = false;
-});
-</script>
 <script>
 (function(){var els=document.querySelectorAll('.reveal');
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visible');});return;}
