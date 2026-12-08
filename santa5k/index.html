@@ -9,13 +9,55 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<style>
+/* Santa 5K — tema navideño: rojo Santa, verde pino, dorado y rosa mexicano */
+:root{--xmas-red:#c8102e;--xmas-dark:#7a0e1e;--xmas-green:#0b3d2e;--xmas-gold:#d4af37;--pink:#E4007C;--pink-light:#FF4DA6}
+body{background:#fff7f8}
+.garland{background:linear-gradient(90deg,#c8102e,#0b3d2e,#E4007C,#c8102e);color:#fff;text-align:center;padding:10px 12px;font-size:1.05rem;letter-spacing:.12em;font-weight:700}
+.nav{border-bottom:4px solid var(--xmas-red)}
+.hero{background:linear-gradient(160deg,#7a0e1e 0%,#c8102e 42%,#E4007C 100%);color:#fff;border-radius:0}
+.hero .kicker{color:#ffd700}
+.hero h1{color:#fff}
+.hero h1 span.pink{color:#ff9ecf}
+.hero p.lead{color:#fff}
+.hero-quote{color:#ffe9f3}
+.hero-quote::before{color:#ffd700}
+.hero .strip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);color:#fff}
+.hero .strip strong{color:#fff}
+.hero .btn.ghost{border-color:#fff;color:#fff;background:transparent}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.18)}
+.snow{font-size:1.6rem;letter-spacing:.6em;text-align:center;opacity:.95}
+#santa5k h2{color:var(--xmas-dark)}
+#santa5k .sub{color:#6b3a44}
+.santa-badge{background:var(--xmas-red);color:#fff}
+.santa-card{background:#fff;border:3px solid var(--xmas-red);border-top:12px solid var(--xmas-green);box-shadow:0 18px 40px rgba(200,16,46,.18)}
+.santa-big{color:var(--xmas-red)}
+.santa-big em{color:var(--pink)}
+.santa-detail strong{color:var(--pink)}
+.santa-detail:nth-child(2) strong{color:var(--xmas-green)}
+.santa-pending{background:#fff0f3;border:2px dashed var(--xmas-red)}
+.santa-pending strong{color:var(--xmas-dark)}
+.santa-confirm{color:var(--xmas-green)}
+.santa-form h3{color:var(--xmas-dark)}
+.santa-form label{color:var(--xmas-dark)}
+.santa-form input{border:2px solid #f2b8c6}
+.santa-form input:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(228,0,124,.25);outline:none}
+.santa-share a{color:var(--pink)}
+footer{background:var(--xmas-green);color:#fff}
+footer a{color:#ff9ecf}
+</style>
+
 </head>
 <body>
+<div class="garland" aria-hidden="true">🎄 ❄️ 🎅 ✨ 🎁 ❄️ 🎄 ✨ 🎅 ❄️ 🎁 ✨ 🎄</div>
+
 <header class="nav"><a class="logo" href="../">JAQUI<span>_</span>SALINAS</a><nav class="menu"><a href="../">← Volver al Running Club</a><a href="#registro">Registro</a></nav></header>
 <main id="top">
 
 <section class="hero">
-<p class="kicker">Jaqui Running Club — Puebla · México</p>
+<p class="snow" aria-hidden="true">❄️ 🎄 🎅 ✨ ❄️</p>
+
+<p class="kicker">🎄 Jaqui Running Club — Puebla · México 🎄</p>
 <h1>SANTA<br><span class="pink">5K</span></h1>
 <p class="lead">La carrera más festiva del club: 5 kilómetros vestidas de Santa, con gorro rojo, música navideña y toda la familia.</p>
 <p class="hero-quote">“Cada paso me hace más fuerte: yo no me rindo.”</p>
