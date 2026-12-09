@@ -1,8 +1,8 @@
-/* Jaqui Running Club — estilo limpio tipo Webflow (editorial, aireado) */
+/* Conecta Run — estilo limpio tipo Webflow (editorial, aireado) */
 :root{
   --black:#111111; --ink:#1a1a1a; --white:#ffffff; --paper:#fbfbf8;
   --soft:#f2f2ee; --grey:#6b6b6b; --muted:#5a5a5a; --line:#e5e5e0;
-  --pink:#E4007C; --pink-light:#FF4DA6; --red:#e10600; --text:#1a1a1a;
+  --pink:#1BA098; --pink-light:#7FD1C7; --red:#e10600; --text:#1a1a1a;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -13,8 +13,9 @@ img{max-width:100%}
 
 /* Nav limpia */
 .nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.logo{font-family:'Archivo Black','Anton',sans-serif;font-weight:900;font-size:1rem;color:#111;text-decoration:none;letter-spacing:.03em;text-transform:uppercase}
-.logo span{color:var(--red)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:'Archivo Black','Anton',sans-serif;font-weight:900;font-size:1rem;color:#111;text-decoration:none;letter-spacing:.03em;text-transform:uppercase}
+.logo img{height:46px;width:auto;display:block}
+.logo span{color:var(--pink)}
 .menu{display:flex;gap:20px;flex-wrap:wrap}
 .menu a{color:#111;text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 .menu a:hover{color:var(--red)}
@@ -164,8 +165,8 @@ footer a{color:var(--pink-light)}
 }
 
 /* ===== Animación cálida (reveal al scroll, hover, flotación) ===== */
-body{cursor:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><path d='M1 11 H6' stroke='%23E4007C' stroke-width='2' stroke-linecap='round'/><path d='M0 16 H5' stroke='%23FF4DA6' stroke-width='2' stroke-linecap='round'/><path d='M1 21 H6' stroke='%23E4007C' stroke-width='2' stroke-linecap='round'/><path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='%23E4007C'/><path d='M9 20 L30 20 L29 24 L11 24 C9 24 8 22 9 20 Z' fill='%23ffffff' stroke='%23111111' stroke-width='1'/><path d='M17 11 L20 14 M20 10 L23 13' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round'/></svg>") 16 16, auto}
-a,button,input{cursor:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><path d='M1 11 H6' stroke='%23E4007C' stroke-width='2' stroke-linecap='round'/><path d='M0 16 H5' stroke='%23FF4DA6' stroke-width='2' stroke-linecap='round'/><path d='M1 21 H6' stroke='%23E4007C' stroke-width='2' stroke-linecap='round'/><path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='%23E4007C'/><path d='M9 20 L30 20 L29 24 L11 24 C9 24 8 22 9 20 Z' fill='%23ffffff' stroke='%23111111' stroke-width='1'/><path d='M17 11 L20 14 M20 10 L23 13' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round'/></svg>") 16 16, pointer}
+body{cursor:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><path d='M1 11 H6' stroke='%231BA098' stroke-width='2' stroke-linecap='round'/><path d='M0 16 H5' stroke='%237FD1C7' stroke-width='2' stroke-linecap='round'/><path d='M1 21 H6' stroke='%231BA098' stroke-width='2' stroke-linecap='round'/><path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='%231BA098'/><path d='M9 20 L30 20 L29 24 L11 24 C9 24 8 22 9 20 Z' fill='%23ffffff' stroke='%23111111' stroke-width='1'/><path d='M17 11 L20 14 M20 10 L23 13' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round'/></svg>") 16 16, auto}
+a,button,input{cursor:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><path d='M1 11 H6' stroke='%231BA098' stroke-width='2' stroke-linecap='round'/><path d='M0 16 H5' stroke='%237FD1C7' stroke-width='2' stroke-linecap='round'/><path d='M1 21 H6' stroke='%231BA098' stroke-width='2' stroke-linecap='round'/><path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='%231BA098'/><path d='M9 20 L30 20 L29 24 L11 24 C9 24 8 22 9 20 Z' fill='%23ffffff' stroke='%23111111' stroke-width='1'/><path d='M17 11 L20 14 M20 10 L23 13' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round'/></svg>") 16 16, pointer}
 
 /* Reveal suave al hacer scroll (solo cuando JS está activo; ver <noscript>) */
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -201,3 +202,5 @@ html.animated-cursor,html.animated-cursor body,html.animated-cursor a,html.anima
 @media(max-width:760px){
   .lang-switch{margin-left:0}
 }
+
+.slogan{margin-top:18px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-size:.95rem}

@@ -1,15 +1,15 @@
-/* Jaqui Running Club — cursor tenis animado que camina con el mouse.
-   Reutiliza el SVG del cursor tenis rosa actual (#E4007C).
+/* Conecta Run — cursor tenis animado que camina con el mouse.
+   Reutiliza el SVG del cursor tenis rosa actual (#1BA098).
    Sin JS (o en pantallas táctiles) queda el cursor tenis estático
    definido en style.css como fallback. */
 (function () {
   if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) return;
 
   var SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 32 32" aria-hidden="true">'
-    + "<path d='M1 11 H6' stroke='#E4007C' stroke-width='2' stroke-linecap='round'/>"
-    + "<path d='M0 16 H5' stroke='#FF4DA6' stroke-width='2' stroke-linecap='round'/>"
-    + "<path d='M1 21 H6' stroke='#E4007C' stroke-width='2' stroke-linecap='round'/>"
-    + "<path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='#E4007C'/>"
+    + "<path d='M1 11 H6' stroke='#1BA098' stroke-width='2' stroke-linecap='round'/>"
+    + "<path d='M0 16 H5' stroke='#7FD1C7' stroke-width='2' stroke-linecap='round'/>"
+    + "<path d='M1 21 H6' stroke='#1BA098' stroke-width='2' stroke-linecap='round'/>"
+    + "<path d='M10 18 C12 12 16 9 21 10 L26 12 C29 13 30 15 30 17 C30 19 28 20 25 20 L12 21 C10 21 9 20 10 18 Z' fill='#1BA098'/>"
     + "<path d='M9 20 L30 20 L29 24 L11 24 C9 24 8 22 9 20 Z' fill='#ffffff' stroke='#111111' stroke-width='1'/>"
     + "<path d='M17 11 L20 14 M20 10 L23 13' stroke='#ffffff' stroke-width='1.4' stroke-linecap='round'/>"
     + "</svg>";
