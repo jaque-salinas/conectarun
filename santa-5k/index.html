@@ -99,6 +99,16 @@ footer a{color:#ff9ecf}
 .hero .strip{margin-left:auto;margin-right:auto}
 .hero p.lead{margin:18px auto 0;text-align:center}
 .hero .kicker{text-align:center}
+
+/* Cronómetro Santa 5K */
+.countdown{background:var(--xmas-green);color:#fff;text-align:center;padding:36px 16px 42px}
+.countdown h2{color:#ffd700;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:1.4rem;margin:0 0 6px}
+.countdown .count-date{color:#ffe9f3;font-size:1.05rem;margin:0 0 22px}
+.count-boxes{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.count-box{border:2px solid var(--xmas-gold);border-radius:14px;min-width:96px;padding:16px 10px 12px;background:rgba(255,255,255,.06)}
+.count-box .num{font-family:'Archivo Black',sans-serif;font-size:clamp(2.4rem,8vw,3.4rem);line-height:1;color:#fff;display:block}
+.count-box .lbl{font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:#ffd700;font-weight:700;margin-top:8px;display:block}
+.count-today{font-family:'Great Vibes',cursive;font-size:2.4rem;color:#ffd700;margin:0}
 </style>
 
 <script>document.documentElement.classList.add('js');</script>
@@ -123,6 +133,17 @@ footer a{color:#ff9ecf}
 <div class="cta-row"><a class="btn pink" href="#registro" data-i18n="s_btn_reg">Registrarme en la Santa 5K</a><a class="btn ghost" href="../" data-i18n="nav_back">← Volver a Conecta Run</a></div>
 </section>
 
+<section class="countdown reveal">
+<h2 data-i18n="s_count_h2">Faltan para la Santa 5K</h2>
+<p class="count-date" data-i18n="s_count_date">Domingo 20 de diciembre de 2026 · 8:00 a.m.</p>
+<div class="count-boxes" id="count-boxes">
+<div class="count-box"><span class="num" id="cd-d">10</span><span class="lbl" data-i18n="s_count_days">Días</span></div>
+<div class="count-box"><span class="num" id="cd-h">00</span><span class="lbl" data-i18n="s_count_hours">Horas</span></div>
+<div class="count-box"><span class="num" id="cd-m">00</span><span class="lbl" data-i18n="s_count_mins">Min</span></div>
+<div class="count-box"><span class="num" id="cd-s">00</span><span class="lbl" data-i18n="s_count_secs">Seg</span></div>
+</div>
+<p class="count-today" id="count-today" style="display:none" data-i18n="s_count_today">¡Es hoy! 🎄</p>
+</section>
 
 <section class="santa-carousel reveal">
 <h2 data-i18n="s_car_title">La Santa 5K en imágenes</h2>
@@ -160,7 +181,6 @@ footer a{color:#ff9ecf}
 <p data-i18n="s_network"><strong>Networking:</strong> un evento para hacer networking y conocer gente nueva</p>
 </div>
 <p class="santa-confirm" data-i18n="s_confirm1">📸 Habrá stand para fotos.</p>
-<p class="santa-confirm" data-i18n="s_confirm2"><strong>Al registrarte, Jaqui te confirma por WhatsApp tu lugar en la carrera.</strong></p>
 <div id="registro" class="santa-form">
 <h3 data-i18n="s_form_h3">Registro — Santa 5K</h3>
 <p class="santa-form-sub" data-i18n="s_form_sub1">Llena tus datos y tu registro queda guardado en el formulario de la Santa 5K.</p>
@@ -214,6 +234,18 @@ dots.forEach(function(d,j){d.addEventListener('click',function(){go(j);auto();})
 c.addEventListener('mouseenter',function(){clearInterval(timer);});
 c.addEventListener('mouseleave',auto);
 auto();})();
+</script>
+
+<script>
+(function(){var target=new Date(2026,11,20,8,0,0);
+var d=document.getElementById('cd-d'),h=document.getElementById('cd-h'),m=document.getElementById('cd-m'),s=document.getElementById('cd-s'),boxes=document.getElementById('count-boxes'),today=document.getElementById('count-today');
+if(!d||!h||!m||!s)return;
+function pad(n){return (n<10?'0':'')+n;}
+function tick(){var diff=target-new Date();
+if(diff<=0){if(boxes)boxes.style.display='none';if(today)today.style.display='block';return;}
+var days=Math.floor(diff/86400000),hours=Math.floor(diff/3600000)%24,mins=Math.floor(diff/60000)%60,secs=Math.floor(diff/1000)%60;
+d.textContent=days;h.textContent=pad(hours);m.textContent=pad(mins);s.textContent=pad(secs);}
+tick();setInterval(tick,1000);})();
 </script>
 
 </body>
