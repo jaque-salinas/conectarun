@@ -109,6 +109,9 @@ footer a{color:#ff9ecf}
 .count-box .num{font-family:'Archivo Black',sans-serif;font-size:clamp(2.4rem,8vw,3.4rem);line-height:1;color:#fff;display:block}
 .count-box .lbl{font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:#ffd700;font-weight:700;margin-top:8px;display:block}
 .count-today{font-family:'Great Vibes',cursive;font-size:2.4rem;color:#ffd700;margin:0}
+
+.count-cal{display:inline-block;margin-top:24px;background:var(--xmas-gold);color:#111;font-weight:700;font-size:1rem;padding:12px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.3);transition:transform .2s ease}
+.count-cal:hover{transform:translateY(-2px)}
 </style>
 
 <script>document.documentElement.classList.add('js');</script>
@@ -143,6 +146,7 @@ footer a{color:#ff9ecf}
 <div class="count-box"><span class="num" id="cd-s">00</span><span class="lbl" data-i18n="s_count_secs">Seg</span></div>
 </div>
 <p class="count-today" id="count-today" style="display:none" data-i18n="s_count_today">¡Es hoy! 🎄</p>
+<a class="count-cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Santa%205K%20%E2%80%94%20Conecta%20Run&dates=20261220T080000%2F20261220T100000&details=La%20carrera%20m%C3%A1s%20festiva%20del%20club%3A%20vestidos%20de%20Santa%2C%20con%20gorro%20rojo%20y%20toda%20la%20familia.%20Un%20social%20run%3A%20cada%20quien%20a%20su%20ritmo%2C%20intentando%20lograr%20lo%20m%C3%A1ximo%20posible.%20Corre%2C%20conecta%20y%20crece.%20Registro%3A%20https%3A%2F%2Fjaque-salinas.github.io%2Fconectarun%2Fsanta5k&location=Parque%20Ecol%C3%B3gico%20Revoluci%C3%B3n%20Mexicana%2C%20Puebla&ctz=America%2FMexico_City" target="_blank" rel="noopener" data-i18n="s_cal_btn">📅 Agregar a Google Calendar</a>
 </section>
 
 <section class="santa-carousel reveal">
